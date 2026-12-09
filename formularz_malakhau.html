@@ -1,12 +1,116 @@
-<!DOCTYPE html> 
-<html lang="pl-PL"> 
-<html> 
-	<head> 
-		<meta charset="utf-8"> 
-		<title>Formularz Malakhau</title> 
-	</head> 
-	<body> 
- 		Tutaj będzie formularz.<br>
-		<a href="index.html">Wróć</a>
-	</body> 
-</html> 
+<!DOCTYPE html>
+<html lang="pl-PL">
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>ZADANIE FORMULARZ</title>
+</head>
+<body bgcolor=C7C6C1>
+	<h1>Formularz zapisu na kurs programowania</h1>
+	<form>
+		<TABLE>
+			<TR height="200">
+			<TD width="300"><nobr><b>Podaj imię i nazwisko:</b></TD>
+			<TD width="300"><input name="imienazwisko" size="22"></TD>
+            <TD width="300"><nobr><b>Poziom:</b></TD>
+			<TD width="300"><input type="radio" name="poziom" value="tak">Początkujący 
+			<input type="radio" name="poziom" value="nie">Średni   
+			<br><br> 
+			<input type="radio" name="poziom" value="tak">Zaawansowany
+			<input type="radio" name="poziom" value="tak">Ekspert</TD>
+			</TR>
+			<TR height="200">
+            <TD><nobr><b>Podaj email:</b></TD>
+            <TD><input name="email" size="22"></TD>
+            <TD><nobr><b>Forma:</b></TD>
+			<TD><input type="radio" name="forma" value="nie">Stacjonarna
+			<br><br> 
+			<input type="radio" name="forma" value="tak">Online
+			<br><br> 
+			<input type="radio" name="forma" value="tak">Hybrydowa
+			</TD>
+			</TR>
+			<TR height="200">
+            <TD><nobr><b>Podaj telefon:</b></TD>
+            <TD><input name="telefon" size="22"></TD>
+            <TD><nobr><b>Język:</b></TD>
+			<TD><input type="radio" name="jezyk" value="cplusplus">C++
+			<br><br> 
+			<input type="radio" name="jezyk" value="c">C
+			<br><br> 
+			<input type="radio" name="jezyk" value="python">Python
+			<br><br> 
+			<input type="radio" name="jezyk" value="js">JS
+			<br><br> 
+			<input type="radio" name="jezyk" value="java">Java</TD>
+			</TR>
+			<TR height="200">
+            <TD><nobr><b>Wybierz miasto:</b></TD>
+            <TD>
+				<center><select> 
+					<option value="gdansk">Gdańsk</option> 
+					<option value="gdynia">Gdynia</option> 
+					<option value="sopot">Sopot</option> 
+					<option value="rumia">Rumia</option> 
+					<option value="reda">Reda</option> 
+				</select></center>
+			</TD>
+            <TD><nobr><b>Zainteresowania:</b></TD>
+			<TD><input type="checkbox" name="zaint" value="www">WWW
+			<br><br> 
+			<input type="checkbox" name="zaint" value="aplikacje">Aplikacje
+			<br><br> 
+			<input type="checkbox" name="zaint" value="ai">AI
+			<br><br> 
+			<input type="checkbox" name="zaint" value="gry">Gry</TD>
+			</TR>
+			<TR height="200">
+            <TD><nobr><b>Skąd o nas wiesz?</b></TD>
+            <TD>
+				<center><select> 
+					<option value="blank"></option> 
+					<option value="facebook">Facebook</option> 
+					<option value="instagram">Instagram</option> 
+					<option value="znajomi">Znajomi</option> 
+					<option value="szkola">Szkoła</option> 
+				</select></center>
+			</TD>
+            <TD><nobr><b>Materiały:</b></TD>
+			<TD><input type="checkbox" name="mater" value="wideo">Wideo
+			<br><br> 
+			<input type="checkbox" name="mater" value="ebooki">E-booki
+			<br><br> 
+			<input type="checkbox" name="mater" value="cwiczenia">Ćwiczenia</TD>
+			</TR>
+			<TR height="200">
+            <TD><nobr><b>Godzina zajęć?</b></TD>
+            <TD>
+				<center><select> 
+					<option value="16">16:00</option> 
+					<option value="17">17:00</option> 
+					<option value="18">18:00</option> 
+				</select></center>
+			</TD>
+            <TD><nobr><b>Dodatki:</b></TD>
+			<TD><input type="checkbox" name="dodat" value="certyfikat">Certyfikat
+			<br><br> 
+			<input type="checkbox" name="dodat" value="pendrive">Pendrive
+			<br><br> 
+			<input type="checkbox" name="dodat" value="koszulka">Koszulka
+			<br><br> 
+			<input type="checkbox" name="dodat" value="dlugopis">Długopis
+			<br><br> 
+			<input type="checkbox" name="dodat" value="mentoring">Mentoring</TD>
+			</TR>
+			<TR height="200">
+			<TD width="300"><nobr><b>Napisz coś o sobie:</b></TD>
+			<TD width="300"><input name="o_sobie" size="25" maxlength="200"</TD>
+            <TD width="300"></TD>
+			<TD width="300"></TD>
+			</TR>
+			<TD rowspan=2><nobr><input type="reset" value="Reset" style="height:80px; width:150px"></TD>  
+			<TD rowspan=2><input type="submit" value="Wyślij formularz" style="height:80px; width:150px"></TD>
+		</TABLE>
+	</form>
+</body>
+</html>
