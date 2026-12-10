@@ -13,15 +13,15 @@
 			<TD width="300"><nobr><b>Podaj imię i nazwisko:</b></TD>
 			<TD width="300"><input name="imienazwisko" size="22"></TD>
             <TD width="300"><nobr><b>Poziom:</b></TD>
-			<TD width="300"><input type="radio" name="poziom" value="tak">Początkujący 
-			<input type="radio" name="poziom" value="nie">Średni   
+			<TD width="300"><input type="radio" name="poziom" value="poczatkujacy" checked>Początkujący 
+			<input type="radio" name="poziom" value="sredni">Średni   
 			<br><br> 
-			<input type="radio" name="poziom" value="tak">Zaawansowany
-			<input type="radio" name="poziom" value="tak">Ekspert</TD>
+			<input type="radio" name="poziom" value="zaawansowany">Zaawansowany
+			<input type="radio" name="poziom" value="ekspert">Ekspert</TD>
 			</TR>
 			<TR height="200">
             <TD><nobr><b>Podaj email:</b></TD>
-            <TD><input name="email" size="22"></TD>
+            <TD><input name="email" size="22" placeholder="example@domain.com"></TD>
             <TD><nobr><b>Forma:</b></TD>
 			<TD><input type="radio" name="forma" value="nie">Stacjonarna
 			<br><br> 
@@ -32,7 +32,7 @@
 			</TR>
 			<TR height="200">
             <TD><nobr><b>Podaj telefon:</b></TD>
-            <TD><input name="telefon" size="22"></TD>
+            <TD><input name="telefon" size="22" maxlength="9"></TD>
             <TD><nobr><b>Język:</b></TD>
 			<TD><input type="radio" name="jezyk" value="cplusplus">C++
 			<br><br> 
@@ -92,7 +92,7 @@
 				</select></center>
 			</TD>
             <TD><nobr><b>Dodatki:</b></TD>
-			<TD><input type="checkbox" name="dodat" value="certyfikat">Certyfikat
+			<TD><input type="checkbox" name="dodat" value="certyfikat" checked>Certyfikat
 			<br><br> 
 			<input type="checkbox" name="dodat" value="pendrive">Pendrive
 			<br><br> 
@@ -103,15 +103,15 @@
 			<input type="checkbox" name="dodat" value="mentoring">Mentoring</TD>
 			</TR>
 			<TR height="200">
-			<TD width="300"><nobr><b>Napisz coś o sobie:</b></TD>
-			<TD width="300"><textarea cols="50" rows="4" maxlength="200"></textarea></TD>
             <TD width="300"></TD>
 			<TD width="300"></TD>
+			<TD width="300"><nobr><b>Napisz coś o sobie:</b></TD>
+			<TD width="300"><textarea cols="50" rows="4" maxlength="200"></textarea></TD>
 			</TR>
 			<TR height="200">
 			<TD width="300"></TD>
 			<TD rowspan=2 width="300"><nobr><input type="reset" value="Reset"></TD>  
-			<TD rowspan=2 width="300"><input type="submit" value="Wyślij formularz"></TD>
+			<TD rowspan=2 width="300"><nobr><input type="submit" value="Submit"></TD>
 			<TD width="300"></TD>
 			</TR>
 		</TABLE>
